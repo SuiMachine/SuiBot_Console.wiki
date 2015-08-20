@@ -35,4 +35,10 @@ This will results in adding ansers for:
 You can also remove a custom cvar by using:
 * '''!removeCvar''' command
 If you want to remove all commands which are returning a specific text, use:
-* '''!removeCvar''' command:ALL 
+* '''!removeCvar''' command:ALL
+There are also so called '''restrictedCvars''' available only for moderators, but for now, there is no easy way to add them (only via text file).
+
+Both restrictedCvars and customCvars are saved in a file '''cvars.txt'''. The line for customCvar looks like:
+* <code>[[command:Some text]]</code>
+while the line for restrictedCvar looks like:
+* <code>[<command:Some text>]</code>
