@@ -8,8 +8,8 @@ This wiki will explain all of the commands presents in a bot.
 ## [[Modules and commands#Ask|Ask]]
 ## [[Modules and commands#Blacklist|Blacklist]]
 ## [[Modules and commands#CustomCvars|CustomCvars]]
-## Intervals
-## Leaderboards
-## Quotes
-## Slots
-## Votes
+## [[Modules and commands#Intervals|Intervals]]
+## [[Modules and commands#Leaderboards|Leaderboards]]
+## [[Modules and commands#Quotes|Quotes]]
+## [[Modules and commands#Slots|Slots]]
+## [[Modules and commands#Votes|Votes]]
