@@ -21,4 +21,18 @@ or
 To remove a user from a trusted list use:
 *'''!trustedRemove''' username
 
-==CustomCvars===
+==CustomCvars==
+Custom cvars is a module responsible for responding to custom commands. For example, if you want to advertise forum, you can have a command:
+* '''!forum''' - which will display test "Our forum is: something"
+To add such command, simply type in:
+* '''!addCvar''' forum:Our forum is: something
+Remember not to use exclamation marks. If you want to add multiple commands which return the same text, you can use a variant:
+* '''!addCvars''' command1,command2,command3:Our forum is: Something.
+This will results in adding ansers for:
+* '''!command1'''
+* '''!command2'''
+* '''!command3'''
+You can also remove a custom cvar by using:
+* '''!removeCvar''' command
+If you want to remove all commands which are returning a specific text, use:
+* '''!removeCvar''' command:ALL 
