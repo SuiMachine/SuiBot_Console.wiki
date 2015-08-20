@@ -8,9 +8,6 @@ Port:6667
 Username:Your Username
 Password:Auth Password
 Channel:Your channel
-
-
-
 PhraseFiltering:True
 QuotesEnabled:True
 SafeAskMode:True
