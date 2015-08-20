@@ -5,32 +5,32 @@ Commands are:<br />
 * '''!commands'''                 //Displays a link to this page.
 * '''!ask Question'''             //Returns a random answer to a question.
 * '''!slots <number>'''           //Bet <number> of coins in slots.
-* !coins                          //Displays the amount of coins you have.
-* !quote                          //Displays random quote
-* !quote text                     //Displays quote, filtered with a text it should go - !quote User:Quote, as that's Quote's syntax
-* !quoteID <number>               //Displays quote from an ID
-* !getNumberofquotes              //Displays number of quotes.
-* !customCvars                    //Displays available customCvars
+* '''!coins'''                          //Displays the amount of coins you have.
+* '''!quote'''                          //Displays random quote
+* '''!quote text'''                    //Displays quote, filtered with a text it should go - !quote User:Quote, as that's Quote's syntax
+* '''!quoteID <number>'''              //Displays quote from an ID
+* '''!getNumberofquotes'''             //Displays number of quotes.
+* '''!customCvars'''                    //Displays available customCvars
  
 '''Mod commands:'''
-* !addquote Person:Text           //Adds a quote to a list. Do not use "" and stick to the syntax.
-* !removeQuote <number>           //Removes quote based on ID.
-* !intervalMessageAdd <number>:Message //Adds a message posted at regular intervals. Where number, should be minutes. E.g. !intervalMessageAdd 15:This is my message will display "This is my message" every 15 min.
-* !intervalMessageShow <number>   //Displays interval message from ID.
-* !intervalMessageRemove <number> //Removes interval message[id].
-* !addCoins user <number>         //Adds number of coins to a user.
-* !ignoreAdd user                 //Adds a user to ignore list (bot won't be responding to him). Ignored list is stored between sessions.
-* !ignoreRemove user              //Removes user from ignored list.
-* !trustedAdd user                        //Adds a user to trusted list (bot doesn't check him for spam). Stored in between sessions.
-* !trustedRemove user             //Removes user from trusted list
-* !leaderboard game_abbreviation  //Displays the best time for game_abbreviation, currently present at Speedrun.com
-* !lb game_abbreviation           //The same, just shorter.
-* !lb game_abbreviation:cathegory //Identical, but allows you to specify the cathegory. Works for !leaderboard as well.
-* !addCvar Cvar:Text              //Adds a custom cvar that displays a text.
-* !addCvar Cvar,Cvar,Cvar:Text    //Adds multiple cvars that display Text.
-* !removeCvar Cvar                //Removes a Cvar
-* !removeCvar Cvar:SINGLE         //The same
-* !removeCvar Cvar:ALL            //Removes cvar and all of the cvars that return the same text.
+* '''!addquote Person:Text'''          //Adds a quote to a list. Do not use "" and stick to the syntax.
+* '''!removeQuote <number>'''           //Removes quote based on ID.
+* '''!intervalMessageAdd <number>:Message''' //Adds a message posted at regular intervals. Where number, should be minutes. E.g. !intervalMessageAdd 15:This is my message will display "This is my message" every 15 min.
+* '''!intervalMessageShow <number>'''   //Displays interval message from ID.
+* '''!intervalMessageRemove <number>''' //Removes interval message[id].
+* '''!addCoins user <number>'''         //Adds number of coins to a user.
+* '''!ignoreAdd user'''                 //Adds a user to ignore list (bot won't be responding to him). Ignored list is stored between sessions.
+* '''!ignoreRemove user'''              //Removes user from ignored list.
+* '''!trustedAdd user'''                        //Adds a user to trusted list (bot doesn't check him for spam). Stored in between sessions.
+* '''!trustedRemove user'''             //Removes user from trusted list
+* '''!leaderboard game_abbreviation'''  //Displays the best time for game_abbreviation, currently present at Speedrun.com
+* '''!lb game_abbreviation'''           //The same, just shorter.
+* '''!lb game_abbreviation:cathegory''' //Identical, but allows you to specify the cathegory. Works for !leaderboard as well.
+* '''!addCvar Cvar:Text'''              //Adds a custom cvar that displays a text.
+* '''!addCvar Cvar,Cvar,Cvar:Text'''    //Adds multiple cvars that display Text.
+* '''!removeCvar Cvar'''                //Removes a Cvar
+* '''!removeCvar Cvar:SINGLE'''         //The same
+* '''!removeCvar Cvar:ALL'''            //Removes cvar and all of the cvars that return the same text.
  
 '''SuperMod commands:'''
-* !killBot                        //Shuts down the bot
+* '''!killBot'''                        //Shuts down the bot
