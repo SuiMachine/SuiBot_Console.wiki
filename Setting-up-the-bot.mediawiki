@@ -2,3 +2,17 @@
 The bot was written entirely in C#, with a base provided by [https://www.youtube.com/watch?v=Ss-OzV9aUZg HarlySober]. It was originally written in '''Microsoft Visual Studios 2013''', but based on its simplicity, it should compile with any newer version. For Mono builds, you can use '''Xamarin Studio'''. Both should work. Oddly enough, Linux's Mono Develop had problems loading a project file. In that case, I guess, you'll have to create a new project and import all of the files.
 
 ==Configuration file==
+After the first run, the bot should create '''config.cfg''' in it's folder.
+<pre>Server:irc.twitch.tv
+Port:6667
+Username:Your Username
+Password:Auth Password
+Channel:Your channel
+
+
+
+PhraseFiltering:True
+QuotesEnabled:True
+SafeAskMode:True
+SlotsEnabled:True
+IntervalMessagesEnabled:True</pre>
