@@ -19,3 +19,6 @@ After that you'll have some additional lines on which modules you'd like to enab
 * SafeAskMode - if safe ask mode is enabled, only moderators can use !ask.
 * SlotsEnabled - is enabling commands related to slots.
 * IntervalMessagesEnabled - is enabling interval commands.
+
+There is one additional line that can be used, which is:
+* <code>SuperMod:Username</code> - this makes a user to be added to SuperModerators list. SuperModerators are considered by a bot to be both Super Moderators and Moderators. This is useful, as they have the right to close the bot and they don't have to wait for Twitch to send OP status. Plus, if the Twitch decides to remove their OP status for a moment, they are not affected by that.
