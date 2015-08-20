@@ -1,5 +1,10 @@
 Section below explains modules available in the bot:
 
+==Main IRC module==
+* '''!ignoreAdd''' user - to add a user to a list that makes the user be ignored by bot (bot doesn't respond).
+* '''!ignoreRemove''' user - removes user
+* '''!killBot''' - turns off the bot
+
 ==Ask==
 Ask is basically 8-ball. You ask a question, a bot gives you a random answer.
 There are 5 lists from which answers can be taken. Bot decides which ones to use based on first word in a question:
@@ -101,5 +106,17 @@ To get the total number of quotes use:
 * '''!getNumberofquotes'''
 
 ==Slots==
+Slots is a module for playing slots and manage coins. The amount of coins is not saved between sessions.
+
+To play coins use:
+* '''!slots''' amount of coins
+
+To see the number of coins, use:
+* '''!coins'''
+
+To add coins to a user use:
+* '''!addCoins''' username amountofcoins
+To add coins to a user, a user must have played slots at least once.
 
 ==Votes==
+Votes is currently in developement
