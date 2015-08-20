@@ -1,7 +1,7 @@
 Note - some of the commands may not be available in all channels!<br />
 Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !GeTnUmBeRoFqUoTeS - you can.... idiot.<br />
 <br />
-'''Commands are:'''
+==Commands==
 * '''!commands'''                 //Displays a link to this page.
 * '''!ask Question'''             //Returns a random answer to a question.
 * '''!slots <number>'''           //Bet <number> of coins in slots.
@@ -12,7 +12,7 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 * '''!getNumberofquotes'''             //Displays number of quotes.
 * '''!customCvars'''                    //Displays available customCvars
  
-'''Mod commands:'''
+==Mod commands==
 * '''!addquote Person:Text'''          //Adds a quote to a list. Do not use "" and stick to the syntax.
 * '''!removeQuote <number>'''           //Removes quote based on ID.
 * '''!intervalMessageAdd <number>:Message''' //Adds a message posted at regular intervals. Where number, should be minutes. E.g. !intervalMessageAdd 15:This is my message will display "This is my message" every 15 min.
@@ -32,5 +32,5 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 * '''!removeCvar Cvar:SINGLE'''         //The same
 * '''!removeCvar Cvar:ALL'''            //Removes cvar and all of the cvars that return the same text.
  
-'''SuperMod commands:'''
+==SuperMod commands==
 * '''!killBot'''                        //Shuts down the bot
