@@ -1,7 +1,7 @@
 Note - some of the commands may not be available in all channels!<br />
 Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !GeTnUmBeRoFqUoTeS - you can.... idiot.<br />
 <br />
-Commands are:<br />
+'''Commands are:'''
 * '''!commands'''                 //Displays a link to this page.
 * '''!ask Question'''             //Returns a random answer to a question.
 * '''!slots <number>'''           //Bet <number> of coins in slots.
