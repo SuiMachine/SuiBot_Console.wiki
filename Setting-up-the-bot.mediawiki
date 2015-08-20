@@ -1,0 +1,2 @@
+==Requirements / Compilation==
+The bot was written entirely in C#, with a base provided by [https://www.youtube.com/watch?v=Ss-OzV9aUZg HarlySober].
