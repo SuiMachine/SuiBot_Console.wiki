@@ -43,6 +43,9 @@ Both restrictedCvars and customCvars are saved in a file '''cvars.txt'''. The li
 while the line for restrictedCvar looks like:
 * <code>[<command:Some text>]</code>
 
+To display customCvars use:
+* '''!customCvars'''
+
 ==Intervals==
 Intervals is a module for sending messages at regular intervals. You can use it for all sorts of announcements or simply spam emotes etc. The way it works, at regular intervals (1 minute) it goes through the list and if any of the values reaches 0, it displays a message from the same index and then resets to original value.
 
@@ -57,3 +60,42 @@ Interval messages are not stored automatically, although they can be read from a
 For example
 * <code>15:This is my interval message</code>
 This will display "This is my interval messsage" each 15 minutes.
+
+==Leaderboards==
+Leaderboards display best times from Speedrun.com. This is done by a library  written by CryZe.
+
+To display the best time from leaderboard, use the command:
+* '''!lb''' abbreviation from speedrun.com
+Alternatively you can also use:
+* '''!leaderboard''' abbreviation from speedrun.com
+or
+* '''!wr''' abbreviation from speedrun.com
+
+For example:
+* !lb dxhr
+or
+* !lb lcgol
+
+To display a best time from specific category, use:
+* !lb abbriv:Cathegory name
+for example:
+* !lb dxhr:All Missions
+'''This may be replaced in the future for other method.'''
+
+===Quotes===
+Quotes module is for storing quotes. Quotes are written into a file each time a new one is added or removed. The file is for quotes is: '''quotes.txt'''.
+
+To add a quote use:
+* '''!addquote''' Person:Text  - for example !addquote Sui:Screw you!
+To get an id of a quote use:
+* '''!quote filtering_text''' For example, !quote Sui should display first quote in a list for Sui.
+
+Typing in:
+* '''!quote''' - will simply display a random quote.
+
+To remove the quote, use:
+* '''!removeQuote ID'''
+To display a quote from a specific ID use:
+* '''!quoteID ID'''
+To get the total number of quotes use:
+* '''!getNumberofquotes'''
