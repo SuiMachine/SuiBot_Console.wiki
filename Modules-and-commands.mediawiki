@@ -10,3 +10,13 @@ There are 5 lists from which answers can be taken. Bot decides which ones to use
 * anything else is an answer from AnswersGeneric.
 
 Currently there is no easy way to add answers.
+
+==Blacklist==
+Blacklist is a module that checks each message if it's not on the blaclist or if it doesn't contain words that are blaclisted and purges it.
+A user can be excluded from a check by beeing added to a trusted list or by being a moderator. To add a user to a trusted list use:
+* '''!trustedAdd''' username
+or
+* '''!permit''' username
+
+To remove a user from a trusted list use:
+*'''!trustedRemove''' username
