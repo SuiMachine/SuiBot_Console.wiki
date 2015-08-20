@@ -8,3 +8,5 @@ There are 5 lists from which answers can be taken. Bot decides which ones to use
 * '''Who''' - is an answer from AnswersPerson.
 * '''Where''' - is an answer from AnswersPlace
 * anything else is an answer from AnswersGeneric.
+
+Currently there is no easy way to add answers.
