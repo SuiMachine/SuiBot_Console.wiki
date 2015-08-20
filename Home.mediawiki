@@ -3,7 +3,7 @@ Welcome to the SuiBot_Console wiki!
 This wiki will explain all of the commands presents in a bot.
 # [[Setting up the bot|Setting up the bot]]
 ## [[Setting up the bot#Requirements / Compilation|Requirements / Compilation]]
-## Configuration file
+## [[Setting up the bot#Configuration file|Configuration file]]
 # Modules and commands
 ## Ask
 ## Blacklist
