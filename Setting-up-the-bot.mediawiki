@@ -7,9 +7,15 @@ After the first run, the bot should create '''config.cfg''' in it's folder.
 Port:6667
 Username:Your Username
 Password:Auth Password
-Channel:Your channel
-PhraseFiltering:True
-QuotesEnabled:True
-SafeAskMode:True
-SlotsEnabled:True
-IntervalMessagesEnabled:True</pre>
+Channel:Your channel</pre>
+
+Simply type in required information:
+* Username: - your username (all lower latter), for example '''suicidemachinebot'''.
+* Password: - your auth password, that you get from http://www.twitchapps.com/tmi/.
+* Channel: - a channel you wish the bot to join, for example '''suicidemachine'''.
+After that you'll have some additional lines on which modules you'd like to enable or disable:
+* PhraseFiltering - is checking blacklist.
+* QuotesEnabled - is enabling commands related to quote.
+* SafeAskMode - if safe ask mode is enabled, only moderators can use !ask.
+* SlotsEnabled - is enabling commands related to slots.
+* IntervalMessagesEnabled - is enabling interval commands.
