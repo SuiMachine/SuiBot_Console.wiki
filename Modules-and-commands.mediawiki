@@ -1,0 +1,10 @@
+Section below explains modules available in the bot:
+
+==Ask==
+Ask is basically 8-ball. You ask a question, a bot gives you a random answer.
+There are 5 lists from which answers can be taken. Bot decides which ones to use based on first word in a question:
+* '''When''' - is an answer from AnswersTime.
+* '''What''' - is an answer from AnswersItem.
+* '''Who''' - is an answer from AnswersPerson.
+* '''Where''' - is an answer from AnswersPlace
+* anything else is an answer from AnswersGeneric.
