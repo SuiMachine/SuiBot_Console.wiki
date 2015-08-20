@@ -42,3 +42,18 @@ Both restrictedCvars and customCvars are saved in a file '''cvars.txt'''. The li
 * <code>[[command:Some text]]</code>
 while the line for restrictedCvar looks like:
 * <code>[<command:Some text>]</code>
+
+==Intervals==
+Intervals is a module for sending messages at regular intervals. You can use it for all sorts of announcements or simply spam emotes etc. The way it works, at regular intervals (1 minute) it goes through the list and if any of the values reaches 0, it displays a message from the same index and then resets to original value.
+
+To add interval message use:
+* '''!intervalMessageAdd''' minutes:Message - eg. '''!intervalMessageAdd 15:Message'''
+As mentioned earlier each message has an index. To display an interval message of specific index, use:
+* '''!intervalMessageShow index''' - eg. '''!intervalMessageShow 1'''
+If you want to remove an interval message, use:
+* '''!intervalMessageRemove index'''
+Interval messages are not stored automatically, although they can be read from a file. To read interval message from a file, create a file: '''interval_messages.txt''' in a folder with a bot's executable. Then open it with text editor and write a line:
+* <code>number:Message</code>
+For example
+* <code>15:This is my interval message</code>
+This will display "This is my interval messsage" each 15 minutes.
