@@ -119,4 +119,18 @@ To add coins to a user use:
 To add coins to a user, a user must have played slots at least once.
 
 ==Votes==
-Votes is currently in developement
+Vote module allows for simple votes. A single user can only vote once.
+
+To call a vote, use:
+* !callVote Your Vote title?
+Then set options for the vote, using:
+* !voteOptions Option 1:Option 2:Option 3 etc. for example (!voteOptions Yes:No:Maybe:Of course). You can have any amount of options.
+Once you've set up both, open the vote using:
+* !voteOpen
+
+Any user can vote on any option, but only once (currently no option to change the vote).
+
+If you want to close the vote, use:
+* !voteClose
+After the vote is closed, you can display results using:
+* !voteResults
