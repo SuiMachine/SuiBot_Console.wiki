@@ -81,11 +81,13 @@ For example:
 or
 * !lb lcgol
 
+To display available categories with their IDs, use:
+* !lb abbriv:cat
+
 To display a best time from specific category, use:
-* !lb abbriv:Cathegory name
+* !lb abbriv:ID
 for example:
-* !lb dxhr:All Missions
-'''This may be replaced in the future for other method.'''
+* !lb dxhr:2
 
 ==Quotes==
 Quotes module is for storing quotes. Quotes are written into a file each time a new one is added or removed. The file is for quotes is: '''quotes.txt'''.
