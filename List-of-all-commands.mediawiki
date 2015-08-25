@@ -25,7 +25,8 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 * '''!trustedRemove user'''             //Removes user from trusted list
 * '''!leaderboard game_abbreviation'''  //Displays the best time for game_abbreviation, currently present at Speedrun.com
 * '''!lb game_abbreviation'''           //The same, just shorter.
-* '''!lb game_abbreviation:cathegory''' //Identical, but allows you to specify the cathegory. Works for !leaderboard as well.
+* '''!lb game_abbreviation:ID'''        //Identical, but displays time from other category.
+* '''!lb game_abbreviation:cat'''       //Displays available categories and their IDs
 * '''!addCvar Cvar:Text'''              //Adds a custom cvar that displays a text.
 * '''!addCvar Cvar,Cvar,Cvar:Text'''    //Adds multiple cvars that display Text.
 * '''!removeCvar Cvar'''                //Removes a Cvar
