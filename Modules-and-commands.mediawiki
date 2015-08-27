@@ -5,6 +5,10 @@ Section below explains modules available in the bot:
 * '''!ignoreRemove''' user - removes user
 * '''!killBot''' - turns off the bot
 
+==Json status==
+Json status checks Twitch JSON file to figure out, whatever the stream is still online or not. If it's not - it prevents stops sending interval messages.
+* '''!updateJsoninfo''' - manually performs a Json update.
+
 ==Ask==
 Ask is basically 8-ball. You ask a question, a bot gives you a random answer.
 There are 5 lists from which answers can be taken. Bot decides which ones to use based on first word in a question:
