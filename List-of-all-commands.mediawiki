@@ -11,7 +11,15 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 * '''!quoteID (number)'''              //Displays quote from an ID
 * '''!getNumberofquotes'''             //Displays number of quotes.
 * '''!customCvars'''                    //Displays available customCvars
- 
+
+==Trusted users commands==
+* '''!leaderboard game_abbreviation'''  //Displays the best time for game_abbreviation, currently present at Speedrun.com
+* '''!lb game_abbreviation'''           //The same, just shorter.
+* '''!lb game_abbreviation:ID'''        //Identical, but displays time from other category.
+* '''!lb game_abbreviation:cat'''       //Displays available categories and their IDs 
+
+Note: Moderators are automatically trusted users.
+
 ==Mod commands==
 * '''!addquote Person:Text'''          //Adds a quote to a list. Do not use "" and stick to the syntax.
 * '''!removeQuote (number)'''           //Removes quote based on ID.
@@ -23,10 +31,6 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 * '''!ignoreRemove user'''              //Removes user from ignored list.
 * '''!trustedAdd user'''                        //Adds a user to trusted list (bot doesn't check him for spam). Stored in between sessions.
 * '''!trustedRemove user'''             //Removes user from trusted list
-* '''!leaderboard game_abbreviation'''  //Displays the best time for game_abbreviation, currently present at Speedrun.com
-* '''!lb game_abbreviation'''           //The same, just shorter.
-* '''!lb game_abbreviation:ID'''        //Identical, but displays time from other category.
-* '''!lb game_abbreviation:cat'''       //Displays available categories and their IDs
 * '''!addCvar Cvar:Text'''              //Adds a custom cvar that displays a text.
 * '''!addCvar Cvar,Cvar,Cvar:Text'''    //Adds multiple cvars that display Text.
 * '''!removeCvar Cvar'''                //Removes a Cvar
