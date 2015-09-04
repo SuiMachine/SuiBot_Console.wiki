@@ -43,3 +43,7 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
  
 ==SuperMod commands==
 * '''!killBot'''                        //Shuts down the bot
+
+==At work==
+* !pb - should display a PB from currently streamed game. It should also display PB from other games.
+* !bet - bet X coins on some number (and related to that - !betOpen, !betClose)
