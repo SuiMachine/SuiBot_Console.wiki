@@ -40,6 +40,7 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 * '''!removeCvar Cvar:SINGLE'''         //The same
 * '''!removeCvar Cvar:ALL'''            //Removes cvar and all of the cvars that return the same text.
 * '''!updateJsonInfo'''                 //Checks Twitch Json to see if the stream is online and then returns the status in a chat. This is also done in the background every 5 minutes.
+* '''!forceSpeedrunPage NAME'''         //Forces Speedrun Page. Use "empty" to disable it
  
 ==SuperMod commands==
 * '''!killBot'''                        //Shuts down the bot
