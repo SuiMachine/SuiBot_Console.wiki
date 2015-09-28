@@ -53,7 +53,7 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 
 ==Other information==
 ===Filter syntax===
-* For a full syntax use: [message]
+* For a full phrase use: [message]
 * For starts with use: *message]
 * For ends with use: [message*
 * For word filter use *message*
