@@ -15,9 +15,10 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 
 ==Trusted users commands==
 * '''!leaderboard game_abbreviation'''  //Displays the best time for game_abbreviation, currently present at Speedrun.com
-* '''!lb game_abbreviation'''           //The same, just shorter.
-* '''!lb game_abbreviation:ID'''        //Identical, but displays time from other category.
-* '''!lb game_abbreviation:cat'''       //Displays available categories and their IDs 
+* '''!wr game_abbreviation'''           //The same, just shorter.
+* '''!wr game_abbreviation:ID'''        //Identical, but displays time from other category.
+* '''!wr game_abbreviation:cat'''       //Display available categories and their IDs 
+* '''!pb'''                             //Displays the streamers PB (assuming the bot was configured to get it from speedrun.com)
 * '''!deathAdd'''                       //Adds a death to a death counter.
 * '''!deathAdd NUMBER'''                //Adds a number of deaths to a counter.
 * '''!deathRemove'''                    //Removes a death from a counter.
@@ -40,6 +41,7 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 * '''!removeCvar Cvar:SINGLE'''         //The same
 * '''!removeCvar Cvar:ALL'''            //Removes cvar and all of the cvars that return the same text.
 * '''!updateJsonInfo'''                 //Checks Twitch Json to see if the stream is online and then returns the status in a chat. This is also done in the background every 5 minutes.
+* '''!speedrunName NAME'''              //Sets the streamers name to get results from speedrun.com
 * '''!forceSpeedrunPage NAME'''         //Forces Speedrun Page. Use "empty" to disable it
 * '''!filterAdd FILTER'''               //Adds a filter (see [[List-of-all-commands#filter-syntax|this]] for syntax).
 * '''!filterRemove FILTER'''            //Remove a filter (see [[List-of-all-commands#filter-syntax|this]] for syntax).
@@ -48,7 +50,6 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 * '''!killBot'''                        //Shuts down the bot
 
 ==At work==
-* !pb - should display a PB from currently streamed game. It should also display PB from other games.
 * !bet - bet X coins on some number (and related to that - !betOpen, !betClose)
 
 ==Other information==
