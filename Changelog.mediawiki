@@ -1,0 +1,7 @@
+==1.0==
+===1.0.0.2===
+* Fixed autoupdater to work on Linux, by generating sh file. Naturally - mono is still required.
+
+===1.0.0.1===
+* First release with a proper version numeration.
+* Added autoupdater
