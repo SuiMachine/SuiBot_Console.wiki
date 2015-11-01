@@ -6,7 +6,7 @@ Section below explains modules available in the bot:
 * '''!killBot''' - turns off the bot
 
 ==Json status==
-Json status checks Twitch JSON file to figure out, whatever the stream is still online or not. If it's not - it prevents stops sending interval messages.
+Json status checks Twitch JSON file to figure out, whatever the stream is still online or not. If it's not - it prevents stops sending interval messages. It is also used to get the viewer PB.
 * '''!updateJsoninfo''' - manually performs a Json update.
 
 ==Ask==
