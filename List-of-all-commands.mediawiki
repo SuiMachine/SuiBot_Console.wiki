@@ -45,6 +45,7 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 * '''!forceSpeedrunPage NAME'''         //Forces Speedrun Page. Use "empty" to disable it
 * '''!filterAdd FILTER'''               //Adds a filter (see [[List-of-all-commands#filter-syntax|this]] for syntax).
 * '''!filterRemove FILTER'''            //Remove a filter (see [[List-of-all-commands#filter-syntax|this]] for syntax).
+* '''!viewerPB'''                       //Displays viewer PB
  
 ==SuperMod commands==
 * '''!killBot'''                        //Shuts down the bot
