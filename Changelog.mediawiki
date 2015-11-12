@@ -1,4 +1,13 @@
 ==1.0==
+===1.0.0.5===
+* Added special responses (like !ask What's the time? etc. - have fun finding all of them)
+* Made the bot check primary category from speedrun.com when using !pb without arguments.
+
+
+===1.0.0.4===
+* Added !viewerPB - which should write down and display viewer peak.
+* Lots of code cleaning.
+
 ===1.0.0.3===
 * Cleaned up PBs and WRs.
 * Added !version.
