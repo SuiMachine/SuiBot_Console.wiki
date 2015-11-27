@@ -1,4 +1,17 @@
 ==1.0==
+===1.0.1===
+* Moved from variables to properties.
+* Added !getProperty and !setProperty to display or set properties, while the bot is running.
+* Added !reload to reload a bot (useful when timers are not initialized).
+* Added "+msg MESSAGE" command line parameter.
+* Added checking the version of config file (and updating it, so it's not ever missing new options).
+* Added dynamic delay to games (based on amount of characters sent during the last minute).
+* Added unique ask responses (make yourself a favour and don't look in a code, get surprised).
+* Added regex check for detecting links, which can be enabled by a new property.
+* Added F.E.A.R. and Dredd vs. Death proxy names to leaderboards.
+
+
+
 ===1.0.0.5===
 * Added special responses (like !ask What's the time? etc. - have fun finding all of them)
 * Made the bot check primary category from speedrun.com when using !pb without arguments.
