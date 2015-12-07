@@ -1,62 +1,26 @@
+==Information==
 These can be set or read using:
 * '''!getProperty'''
-* '''!setProperty'''
-<br />
-==Commands==
-* '''!commands'''                 //Displays a link to this page.
-* '''!ask Question'''             //Returns a random answer to a question.
-* '''!slots (number)'''           //Bet (number) of coins in slots.
-* '''!coins'''                          //Displays the amount of coins you have.
-* '''!quote'''                          //Displays random quote
-* '''!quote text'''                    //Displays quote, filtered with a text it should go - !quote User:Quote, as that's Quote's syntax
-* '''!quoteID (number)'''              //Displays quote from an ID
-* '''!getNumberofquotes'''             //Displays number of quotes.
-* '''!customCvars'''                    //Displays available customCvars
-* '''!deathCounter'''                   //Displays deaths counter.
+* '''!setProperty'''<br />
+To set a property, SuperMod status is required.
 
-==Trusted users commands==
-* '''!leaderboard game_abbreviation'''  //Displays the best time for game_abbreviation, currently present at Speedrun.com
-* '''!wr game_abbreviation'''           //The same, just shorter.
-* '''!wr game_abbreviation:ID'''        //Identical, but displays time from other category.
-* '''!wr game_abbreviation:cat'''       //Display available categories and their IDs 
-* '''!pb'''                             //Displays the streamers PB (assuming the bot was configured to get it from speedrun.com)
-* '''!deathAdd'''                       //Adds a death to a death counter.
-* '''!deathAdd NUMBER'''                //Adds a number of deaths to a counter.
-* '''!deathRemove'''                    //Removes a death from a counter.
-* '''!deathRemove NUMBER'''             //Removes a number of deaths from a counter.
-
-==Mod commands==
-* '''!addquote Person:Text'''          //Adds a quote to a list. Do not use "" and stick to the syntax.
-* '''!removeQuote (number)'''           //Removes quote based on ID.
-* '''!intervalMessageAdd (number):Message''' //Adds a message posted at regular intervals. Where number, should be minutes. E.g. !intervalMessageAdd 15:This is my message will display "This is my message" every 15 min.
-* '''!intervalMessageShow (number)'''   //Displays interval message from ID.
-* '''!intervalMessageRemove (number)''' //Removes interval message[id].
-* '''!addCoins user (number)'''         //Adds number of coins to a user.
-* '''!ignoreAdd user'''                 //Adds a user to ignore list (bot won't be responding to him). Ignored list is stored between sessions.
-* '''!ignoreRemove user'''              //Removes user from ignored list.
-* '''!trustedAdd user'''                        //Adds a user to trusted list (bot doesn't check him for spam). Stored in between sessions.
-* '''!trustedRemove user'''             //Removes user from trusted list
-* '''!addCvar Cvar:Text'''              //Adds a custom cvar that displays a text.
-* '''!addCvar Cvar,Cvar,Cvar:Text'''    //Adds multiple cvars that display Text.
-* '''!removeCvar Cvar'''                //Removes a Cvar
-* '''!removeCvar Cvar:SINGLE'''         //The same
-* '''!removeCvar Cvar:ALL'''            //Removes cvar and all of the cvars that return the same text.
-* '''!updateJsonInfo'''                 //Checks Twitch Json to see if the stream is online and then returns the status in a chat. This is also done in the background every 5 minutes.
-* '''!speedrunName NAME'''              //Sets the streamers name to get results from speedrun.com
-* '''!forceSpeedrunPage NAME'''         //Forces Speedrun Page. Use "empty" to disable it
-* '''!filterAdd FILTER'''               //Adds a filter (see [[List-of-all-commands#filter-syntax|this]] for syntax).
-* '''!filterRemove FILTER'''            //Remove a filter (see [[List-of-all-commands#filter-syntax|this]] for syntax).
-* '''!viewerPB'''                       //Displays viewer PB
- 
-==SuperMod commands==
-* '''!killBot'''                        //Shuts down the bot
-
-==At work==
-* !bet - bet X coins on some number (and related to that - !betOpen, !betClose)
-
-==Other information==
-===Filter syntax===
-* For a full phrase use: [message]
-* For starts with use: *message]
-* For ends with use: [message*
-* For word filter use *message*
+==Properties==
+Please remember that character cases do matter! '''Bold''' properties require restart if switched to enabled.
+* GamesDelay
+** SlotsInitialCoins
+* quoteEnabled
+* safeAskMode
+* filteringEnabled
+** filteringHarsh
+** filteringRespond
+* slotsEnable
+* '''intervalMessagesEnabled'''
+* deathCounterEnabled
+** deaths
+** delayBetweenAddedDeaths
+** leaderBoardEnabled
+* vocalMode
+* '''voteEnabled'''
+* '''viewerPBActive'''
+* '''adjustGamesDelayBasedOnChatActivity'''
+* '''disableFunctionsWithHighlyActiveChat'''
