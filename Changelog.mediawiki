@@ -1,4 +1,8 @@
 ==1.0==
+===1.0.2===
+* Fixed an error when closing the bot (by adding close to stream reader of userinfo.txt)
+* Added !allowToPostLinks and !resetAllowToPostLinks (because you don't always want to add a person to trusted).
+
 ===1.0.1===
 * Moved from variables to properties.
 * Added !getProperty and !setProperty to display or set properties, while the bot is running.
@@ -9,8 +13,6 @@
 * Added unique ask responses (make yourself a favour and don't look in a code, get surprised).
 * Added regex check for detecting links, which can be enabled by a new property.
 * Added F.E.A.R. and Dredd vs. Death proxy names to leaderboards.
-
-
 
 ===1.0.0.5===
 * Added special responses (like !ask What's the time? etc. - have fun finding all of them)
