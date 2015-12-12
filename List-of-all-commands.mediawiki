@@ -33,8 +33,10 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 * '''!addCoins user (number)'''         //Adds number of coins to a user.
 * '''!ignoreAdd user'''                 //Adds a user to ignore list (bot won't be responding to him). Ignored list is stored between sessions.
 * '''!ignoreRemove user'''              //Removes user from ignored list.
-* '''!trustedAdd user'''                        //Adds a user to trusted list (bot doesn't check him for spam). Stored in between sessions.
+* '''!trustedAdd user'''                //Adds a user to trusted list (bot doesn't check him for spam). Stored in between sessions.
 * '''!trustedRemove user'''             //Removes user from trusted list
+* '''!allowToPostLinks user'''          //Increases the number of messages in the blacklist, so the user can post links.
+* '''!resetAllowToPostLinks user'''     //Resets the amount of messages user has to 0.
 * '''!addCvar Cvar:Text'''              //Adds a custom cvar that displays a text.
 * '''!addCvar Cvar,Cvar,Cvar:Text'''    //Adds multiple cvars that display Text.
 * '''!removeCvar Cvar'''                //Removes a Cvar
