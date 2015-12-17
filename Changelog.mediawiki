@@ -3,9 +3,9 @@
 * Fixed an error when closing the bot (by adding close to stream reader of userinfo.txt)
 * Added !allowToPostLinks and !resetAllowToPostLinks (because you don't always want to add a person to trusted).
 
-===1.0.2.1===
+====1.0.2.1====
 * Added few proxy names related to Heroes of Might and Magic games
-===1.0.2.2===
+====1.0.2.2====
 * Fixed a duplicate, which was causing a crash.
 
 ===1.0.1===
