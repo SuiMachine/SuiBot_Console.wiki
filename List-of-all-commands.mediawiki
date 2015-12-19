@@ -15,10 +15,12 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 
 ==Trusted users commands==
 * '''!leaderboard game_abbreviation'''  //Displays the best time for game_abbreviation, currently present at Speedrun.com
-* '''!wr game_abbreviation'''           //The same, just shorter.
-* '''!wr game_abbreviation:ID'''        //Identical, but displays time from other category.
-* '''!wr game_abbreviation:cat'''       //Display available categories and their IDs 
-* '''!pb'''                             //Displays the streamers PB (assuming the bot was configured to get it from speedrun.com)
+* '''!wr game'''                        //The same, just shorter.
+* '''!wr game:ID'''                     //Identical, but displays time from other category.
+* '''!wr game:cat'''                    //Display available categories and their IDs 
+* '''!wr game:level:Index'''            //Displays a WR for the level of an index
+* '''!wr game:level'''                  //Displays levels and their indexes
+* '''!pb'''                             //Displays the streamers PB (assuming the bot was configured to get it from speedrun.com). PB also can be used with same syntaxes as !wr (look above).
 * '''!deathAdd'''                       //Adds a death to a death counter.
 * '''!deathAdd NUMBER'''                //Adds a number of deaths to a counter.
 * '''!deathRemove'''                    //Removes a death from a counter.
