@@ -3,9 +3,11 @@
 * Added function that distinguishes whatever the ':' is a part of a name (followed up by space) or whatever it's a separator for categoryID.
 * Extended leaderboards to be able to check times for levels (using syntax eg. !wr hitman3:level:1)
 
-====1.0.3.1.====
+====1.0.3.1====
 * Extended leaderboards even further to check !pb of levels (same syntax).
 
+====1.0.3.2====
+* Actually tied '''adjustGamesDelayBasedOnChatActivity''' property to something.
 ===1.0.2===
 * Fixed an error when closing the bot (by adding close to stream reader of userinfo.txt)
 * Added !allowToPostLinks and !resetAllowToPostLinks (because you don't always want to add a person to trusted).
