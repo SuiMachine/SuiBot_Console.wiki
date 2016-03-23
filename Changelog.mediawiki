@@ -2,6 +2,8 @@
 ===1.0.4===
 * Option to read server and port from TMI (due to transition to aws servers) - enabled by default, can be disabled in config file.
 * Added !highlight, which adds a note to a highlight.txt file with current stream date, hour and how far into the stream it is.
+* Improved harsh URL detector (it should no longer purge people who didn't actually post a link).
+* Added "this" variable for leaderboards, to make it easier to look for best times for non main category of currently streamed game.
 * This build is occasionally haunted by Mike Uyama - don't worry.
 
 ===1.0.3===
