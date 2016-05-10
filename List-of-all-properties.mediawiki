@@ -10,6 +10,7 @@ Please remember that character cases do matter! '''Bold''' properties require re
 ** SlotsInitialCoins
 * quoteEnabled
 * safeAskMode
+* fortuneTellerEnabled
 * filteringEnabled
 ** filteringHarsh
 ** filteringRespond
