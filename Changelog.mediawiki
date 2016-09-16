@@ -1,7 +1,7 @@
 ==1.1==
 ===1.1.1===
 * Some adjustments to connection method and cleanup.
-* Proxyname for ''Star Wars: Jedi Knight II - Jedi Outcast''.
+* Proxyname for '''Star Wars: Jedi Knight II - Jedi Outcast'''.
 
 ====1.1.1.1====
 * Added **Client-ID** when doing Json update.
