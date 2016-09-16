@@ -4,10 +4,10 @@
 * Proxyname for '''Star Wars: Jedi Knight II - Jedi Outcast'''.
 
 ====1.1.1.1====
-* Added **Client-ID** when doing Json update.
-* Added Answers for **Why**
-* Added **This or That** detection and answers.
-* Added **Quake 2** and **DMC** to proxy names.
+* Added '''Client-ID''' when doing Json update (because apparently Twitch requires it now).
+* Added Answers for '''Why'''.
+* Added '''This or That''' detection and answers.
+* Added '''Quake 2''' and '''DMC''' to proxy names.
 
 ===1.1.0 ("Horace Update")===
 * Migrated from low-level TCP connection to **SmartIRC4Net** libary for maximum box stability in a long-term use (bot should auto reconnect now as well) - this requires planty of changes, so there may be one or two new bugs.
