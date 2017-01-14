@@ -1,6 +1,6 @@
 ==1.2==
 ===1.2.0===
-* Added support for CleverBot.io (you'll have to create a CleverBot.io account and provide APIUser an APIKey in config file). For **Linux** (and pretty much all Mono users) - you may need to update Mono to Beta Version to avoid exception related to SSL certificates.
+* Added support for CleverBot.io in Ask module (you'll have to create a CleverBot.io account and provide APIUser an APIKey in config file). For **Linux** (and pretty much all Mono users) - you may need to update Mono to Beta Version to avoid exception related to SSL certificates.
 
 ==1.1==
 ===1.1.1===
