@@ -1,3 +1,7 @@
+==1.2==
+===1.2.0===
+* Added support for CleverBot.io (you'll have to create a CleverBot.io account and provide APIUser an APIKey in config file).
+
 ==1.1==
 ===1.1.1===
 * Some adjustments to connection method and cleanup.
