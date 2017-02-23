@@ -3,7 +3,7 @@
 * Replaced CleverBot.io, with direct queries to Cleverbot API. You'll need to create an Cleverbot API account (the free one allows you for 5000 queries / month).
 
 ===1.2.0===
-* Added support for CleverBot.io in Ask module <strike>(you'll have to create a CleverBot.io account and provide APIUser an APIKey in config file)</strike>. For **Linux** (and pretty much all Mono users) - you may need to update Mono to Beta Version to avoid exception related to SSL certificates.
+* Added support for CleverBot.io in Ask module <strike>(you'll have to create a CleverBot.io account and provide APIUser an APIKey in config file)</strike>. For '''Linux''' (and pretty much all Mono users) - you may need to update Mono to Beta Version to avoid exception related to SSL certificates.
 
 ==1.1==
 ===1.1.1===
