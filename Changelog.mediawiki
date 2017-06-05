@@ -1,4 +1,7 @@
 ==1.4==
+===1.4.1===
+* The bot should now state that the stream is down when using vodcast, but should detect the game nevertheless. It won't be posting interval messages either when vodcasting.
+
 ===1.4.0===
 * Added trash character purging. It uses the same rules normal word/phrase filters (ergo doesn't apply to mods and trusted).
 
