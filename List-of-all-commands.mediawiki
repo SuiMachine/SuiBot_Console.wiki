@@ -5,13 +5,14 @@ Note #2 - commands are NOT case-sensitive. If you want to write like an idiot !G
 * '''!commands'''                 //Displays a link to this page.
 * '''!ask Question'''             //Returns a random answer to a question.
 * '''!slots (number)'''           //Bet (number) of coins in slots.
-* '''!coins'''                          //Displays the amount of coins you have.
-* '''!quote'''                          //Displays random quote
+* '''!coins'''                         //Displays the amount of coins you have.
+* '''!quote'''                         //Displays random quote
 * '''!quote text'''                    //Displays quote, filtered with a text it should go - !quote User:Quote, as that's Quote's syntax
 * '''!quoteID (number)'''              //Displays quote from an ID
 * '''!getNumberofquotes'''             //Displays number of quotes.
-* '''!customCvars'''                    //Displays available customCvars
-* '''!deathCounter'''                   //Displays deaths counter.
+* '''!customCvars'''                   //Displays available customCvars
+* '''!deathCounter'''                  //Displays deaths counter.
+* '''!srl'''                           //Looks through SRL races and returns a Kadgar multi-twitch link, if a streamer is participating in a race.
 
 ==Trusted users commands==
 * '''!leaderboard game_abbreviation'''  //Displays the best time for game_abbreviation, currently present at Speedrun.com
