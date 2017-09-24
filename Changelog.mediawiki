@@ -1,3 +1,11 @@
+==1.5==
+===1.5.0===
+* Removed fortune teller, as it was a crappy component.
+* Added '''!srl''' command, which checks SRL to see if a streamer is during a race and returns a kadgar link, if he/she is.
+* Added an option to force category for Leaderboards. This can be done with '''!setCategory *category number*''', e.g. '''!setCategory 2'''.
+* Unified and simplified HTTP Requests (for SRL / Cleverbot and Twitch API)
+
+
 ==1.4==
 ===1.4.1===
 * The bot should now state that the stream is down when using vodcast, but should detect the game nevertheless. It won't be posting interval messages either when vodcasting.
