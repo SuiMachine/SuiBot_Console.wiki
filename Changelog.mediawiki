@@ -43,7 +43,7 @@
 
 ===1.1.0 ("Horace Update")===
 * Migrated from low-level TCP connection to **SmartIRC4Net** libary for maximum box stability in a long-term use (bot should auto reconnect now as well) - this requires planty of changes, so there may be one or two new bugs.
-<strike>* Added Fortune Teller module (!fortune).</strike> (removed in 1.5)
+* <strike>Added Fortune Teller module (!fortune).</strike> (removed in 1.5)
 * Bot can automatically ban people now, based on phrases, words, etc.
 * Removed option to read server and port from TMI (as old irc server is now an alias to new one, so it's no longer nesesery).
 
