@@ -1,4 +1,7 @@
 ==1.5==
+===1.5.1===
+* Set default category to 1 (as it's getting decreased by 1 normally)
+
 ===1.5.0===
 * Removed fortune teller, as it was a crappy component.
 * Added '''!srl''' command, which checks SRL to see if a streamer is during a race and returns a kadgar link, if he/she is.
