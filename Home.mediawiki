@@ -1,5 +1,7 @@
 Welcome to the SuiBot_Console wiki!
 
+May be outdated.
+
 This wiki will explain all of the commands presents in a bot.
 # [[Setting up the bot|Setting up the bot]]
 ## [[Setting up the bot#Requirements / Compilation|Requirements / Compilation]]
